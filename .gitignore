@@ -1,0 +1,18 @@
+# Compiled class files
+bin/
+
+# Eclipse files
+.settings/
+workspace/
+
+# Runtime generated files
+students.txt
+students_report.csv
+courses_report.csv
+top_performers.csv
+assessment_report.csv
+import_students.csv
+
+# OS files
+.DS_Store
+Thumbs.db
